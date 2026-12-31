@@ -9,6 +9,13 @@ redirect_from:
 
 I am Junteng Liu, a first-year PhD candidate at the HKUST NLP Group, advised by Professor Junxian He. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. My research focuses on natural language processing and machine learning.
 
+Personal details
+======
+
+* **Name**: Junteng Liu
+* **Position**: First-year PhD candidate at the HKUST NLP Group
+* **Ph.D. supervisor**: Professor Junxian He
+
 Academic background
 ======
 
@@ -37,9 +44,9 @@ Publications
 * **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025). First author. Published on Arxiv.
 * **On the Perception Bottleneck of VLMs for Chart Understanding** (2025). First author. Published on Arxiv.
 * **On the Universal Truthfulness Hyperplane Inside LLMs** (2024). First author. Published at EMNLP 2024.
-* **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (2024). Published at ICML 2024.
-* **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** (2023). Published at NeurIPS 2023.
-* **Composing Parameter-Efficient Modules with Arithmetic Operations** (2023). Published at NeurIPS 2023.
+* **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (2024). Co-author. Published at ICML 2024.
+* **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** (2023). Co-author. Published at NeurIPS 2023.
+* **Composing Parameter-Efficient Modules with Arithmetic Operations** (2023). Co-author. Published at NeurIPS 2023.
 
 Skills
 ======
